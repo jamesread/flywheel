@@ -1,3 +1,10 @@
+## [1.4.1](https://github.com/jamesread/flywheel/compare/v1.4.0...v1.4.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ci:** valid image tags on pull requests, and a sortable tag on main ([6ab2ec6](https://github.com/jamesread/flywheel/commit/6ab2ec68119fe30b382457c1c78bd12ea8934e26))
+
 # [1.4.0](https://github.com/jamesread/flywheel/compare/v1.3.3...v1.4.0) (2026-11-11)
 
 
