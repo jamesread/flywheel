@@ -1,3 +1,10 @@
+## [1.4.2](https://github.com/jamesread/flywheel/compare/v1.4.1...v1.4.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ui:** use the Flywheel icon as the favicon, not Vite's ([9f21883](https://github.com/jamesread/flywheel/commit/9f21883f5247a7865d8cdfe7161412d8d3291d9a))
+
 ## [1.4.1](https://github.com/jamesread/flywheel/compare/v1.4.0...v1.4.1) (2026-12-31)
 
 
