@@ -50,7 +50,11 @@ jobs:
             type=ref,event=pr
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}
-            type=sha,prefix={{branch}}-
+            # Unix time, as in jamesread/spoon-check: the only tag here that sorts,
+            # so tools can tell which image is newest.
+            type=raw,value={{date 'X'}},enable={{is_default_branch}}
+            # {{branch}} is empty on pull requests, which made an invalid tag.
+            type=sha,prefix={{branch}}-,enable=${{ github.event_name != 'pull_request' }}
             type=raw,value=latest,enable={{is_default_branch}}
 
       - name: Build and push Docker image
